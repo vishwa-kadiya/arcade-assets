@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+  <defs>
+    <radialGradient id="sparkleGlow">
+      <stop offset="0" stop-color="#fff" stop-opacity="1"/>
+      <stop offset=".25" stop-color="#dcecff" stop-opacity=".95"/>
+      <stop offset=".58" stop-color="#82b9f2" stop-opacity=".52"/>
+      <stop offset="1" stop-color="#82b9f2" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softGlow" x="-150%" y="-150%" width="400%" height="400%">
+      <feGaussianBlur stdDeviation=".8"/>
+    </filter>
+  </defs>
+  <rect width="16" height="16" fill="#101B30"/>
+  <path d="M8 1.35 4.9 5.65 6.15 5.4 3.35 8.85 5.15 8.62 2.55 11.75Q8 11.25 13.45 11.75l-2.6-3.13 1.8.23L9.85 5.4l1.25.25L8 1.35Z" fill="#fff"/>
+  <path d="M7.35 11.35h1.3v3.2h-1.3z" fill="#fff"/>
+  <circle cx="10.15" cy="4.05" r="2.15" fill="url(#sparkleGlow)" filter="url(#softGlow)"/>
+  <path d="M10.15 1.95c.22 1.55.62 1.95 2.17 2.17-1.55.22-1.95.62-2.17 2.17-.22-1.55-.62-1.95-2.17-2.17 1.55-.22 1.95-.62 2.17-2.17Z" fill="#fff"/>
+  <circle cx="11.95" cy="2.25" r=".25" fill="#fff"/>
+</svg>
